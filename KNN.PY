@@ -2,7 +2,7 @@ import sklearn
 from sklearn.utils import shuffle
 from sklearn.neighbors import KNeighborsClassifier
 import pandas as pd
-import numpy as np
+import numpy as np #importing
 
 from sklearn import linear_model, preprocessing,
 
